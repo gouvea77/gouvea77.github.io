@@ -7,10 +7,10 @@ Portfólio com os sites e sistemas que desenvolvi, feitos do zero e pensados pri
 ## Projetos
 
 ### Shônaliza · [shonaliza.com.br](https://shonaliza.com.br)
-Painel por assinatura para afiliados da Shopee acompanharem comissão, pedidos e lucro em tempo real. Cada assinante conecta a própria conta e vê só os próprios números.
+Painel por assinatura para afiliados da Shopee acompanharem comissão, pedidos e lucro, com as vendas de ontem logo de manhã. Cada assinante conecta a própria conta e vê só os próprios números.
 
-- Busca as vendas na API de afiliados da Shopee a cada 10 minutos
-- Avisos no Telegram e notificação push no celular quando as comissões chegam
+- Sincroniza com a API de afiliados da Shopee e avisa quando as comissões do dia anterior chegam
+- Avisos pelo Telegram e por notificação push no celular
 - Análise de campanhas da Meta: gasto, comissão, lucro, ROAS e custo por pedido
 - Ferramentas para divulgar: achar produtos, converter link e prompt de vídeo
 - Teste grátis de 7 dias, assinatura via Mercado Pago e programa Indique e ganhe
